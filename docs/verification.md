@@ -31,7 +31,7 @@ The live model also answered a top-scorer question using stored runs, returned t
 
 ## Device-dependent features
 
-The notification service worker displayed a test wicket notification delivered through the browser's developer protocol. Native registration and delivery depend on browser permission and its push provider. Edge's headless session denied native registration. Device-provider delivery remains an open verification item.
+Firefox registered a native Web Push subscription on the public site. A real wicket from the simulator triggered the server's Web Push request, and Firefox displayed the notification with its delivery sequence tag. The test then unsubscribed the browser. Edge also displayed a notification injected through its developer protocol. Headless Edge and Chrome denied native registration in their automated sessions, so browser permissions and push-provider availability matter.
 
 The automated browser exposed the Speech Recognition API. The browser flow checks how a recognized question reaches the grounded Q&A endpoint with a synthetic transcript. Physical microphone capture requires a supported browser, microphone access and the user's spoken input.
 
