@@ -1,20 +1,213 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102d32"><meta name="description" content="Follow the Harbour Series live. Every delivery, over prediction and fan conversation in one match centre."><title>Krikbuzz Live · Match centre</title><link rel="icon" href="/assets/icon-192.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/icons.css"><script type="module" src="/app.js"></script></head>
-<body><a href="#main" class="skip">Skip to match</a><header class="mast"><div class="navwrap"><a class="brand" href="#main" aria-label="Krikbuzz Live home"><span class="brandball" aria-hidden="true"></span><b>KRIKBUZZ</b><span class="brandlive">LIVE</span></a><nav aria-label="Main navigation"><button class="navlink active" id="navMatch"><i data-i="radio"></i>Match centre</button><button class="navlink" id="navLeaders"><i data-i="trophy"></i>Leaderboard</button></nav><div class="navright"><button class="bell" id="alerts" aria-label="Wicket notifications" title="Wicket notifications"><i data-i="bell"></i></button><button class="account" id="account"><i data-i="user-round"></i><span>Sign in</span></button></div></div></header>
-<main id="main"><div class="crumb"><span>Cricket</span><i data-i="chevron-right"></i> Harbour Series</div><section class="heading"><div><h1>Match centre<span>.</span></h1><p>Harbour Series <b>·</b> T5 exhibition</p></div><div id="connection" class="connection"><span></span>Connecting</div></section>
-<div class="grid"><div class="left">
-<section class="board" aria-label="Live scoreboard"><div class="boardphoto"></div><div class="boardinner"><div class="boardtop"><div class="boardlabels"><span class="livechip"><b></b> LIVE</span><span id="inning">Opening feed</span></div><span class="boardround" id="round">MATCH —</span></div>
-<div class="teams" id="teams"><p>Loading live score…</p></div>
-<div class="boardbottom"><span><i data-i="map-pin"></i>Harbour Oval, Mumbai</span><span id="rr">CRR <strong>—</strong></span></div></div></section>
-<div class="overstrip"><span>THIS OVER</span><div id="overballs" class="overballs" aria-label="Deliveries this over"></div><strong id="overruns"></strong></div>
-<section class="panel timeline"><div class="panelheading"><div class="titlerow"><span class="headicon"><i data-i="activity"></i></span><h2>Match timeline</h2></div><span class="submeta" id="ballcount"></span></div>
-<div class="tabs" aria-label="Match timeline views"><button class="sel" data-view="feed">Ball by ball</button><button data-view="score">Scorecard</button><button data-view="wrap">Innings wrap</button></div>
-<div id="feed"></div><div id="score" hidden></div><div id="wrap" hidden></div></section></div>
-<aside class="right"><section class="panel prediction"><div class="panelheading"><div class="titlerow"><span class="headicon orange"><i data-i="crosshair"></i></span><h2>Prediction desk</h2></div><span class="pts"><i data-i="zap"></i>10 pts</span></div>
-<div class="predictionbody"><div id="pickover" class="eyebrow">NEXT OVER</div><h3>How many runs?</h3><div class="buckets" aria-label="Predicted runs"><button data-bucket="0-5">0–5</button><button data-bucket="6-10">6–10</button><button data-bucket="11+">11+</button></div><button class="primary" id="predict"><i data-i="target"></i>Lock prediction</button><p class="hint" id="pickhint">Picks close at the first delivery.</p></div></section>
-<section class="panel pulse"><div class="panelheading"><div class="titlerow"><span class="headicon"><i data-i="chart-no-axes-column"></i></span><h2>Over pulse</h2></div><span class="submeta">RUNS / OVER</span></div><div id="chart"></div></section>
-<section class="panel fanzone"><div class="panelheading"><div class="titlerow"><span class="headicon gold"><i data-i="message-circle"></i></span><h2>Fan zone</h2></div></div>
-<div class="tabs"><button data-fan="chat" class="sel">Fan chat</button><button data-fan="ask"><i data-i="sparkles"></i>Ask the match</button></div>
-<div id="chat"><div id="messages" role="log" aria-label="Fan messages"></div><form id="chatForm" class="composer"><input id="chatText" maxlength="320" required aria-label="Chat message" placeholder="Join the conversation…"><button aria-label="Send chat message"><i data-i="send"></i></button></form></div>
-<div id="ask" hidden><p class="askhint">Ask a question about the recorded deliveries.</p><div class="suggestions"><button>Who is the top scorer?</button><button>What is the run rate?</button></div><p id="answer" aria-live="polite"></p><form id="askForm" class="composer"><input id="question" maxlength="240" required aria-label="Match question" placeholder="Ask the match…"><button id="voice" type="button" aria-label="Dictate a question"><i data-i="mic"></i></button><button aria-label="Ask question"><i data-i="send"></i></button></form></div></section></aside></div></main>
-<footer><span class="mini"><span class="brandball"></span>KRIKBUZZ LIVE</span><span>Harbour Series <b>·</b> Simulated live cricket</span></footer>
-<dialog id="dialog"><button class="close" aria-label="Close dialog"><i data-i="x"></i></button><div id="dialogbody"></div></dialog><div id="toast" role="status" aria-live="polite"></div></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#102d32" />
+    <meta
+      name="description"
+      content="Follow the Harbour Series live. Every delivery, over prediction and fan conversation in one match centre."
+    />
+    <title>Krikbuzz Live · Match centre</title>
+    <link rel="icon" href="/assets/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/icons.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to match</a>
+    <header class="mast">
+      <div class="navwrap">
+        <a class="brand" href="#main" aria-label="Krikbuzz Live home"
+          ><span class="brandball" aria-hidden="true"></span><b>KRIKBUZZ</b
+          ><span class="brandlive">LIVE</span></a
+        >
+        <nav aria-label="Main navigation">
+          <button class="navlink active" id="navMatch">
+            <i data-i="radio"></i>Match centre</button
+          ><button class="navlink" id="navLeaders">
+            <i data-i="trophy"></i>Leaderboard
+          </button>
+        </nav>
+        <div class="navright">
+          <button
+            class="bell"
+            id="alerts"
+            aria-label="Wicket notifications"
+            title="Wicket notifications"
+          >
+            <i data-i="bell"></i></button
+          ><button class="account" id="account">
+            <i data-i="user-round"></i><span>Sign in</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <div class="crumb">
+        <span>Cricket</span><i data-i="chevron-right"></i> Harbour Series
+      </div>
+      <section class="heading">
+        <div>
+          <h1>Match centre<span>.</span></h1>
+          <p>Harbour Series <b>·</b> T5 exhibition</p>
+        </div>
+        <div id="connection" class="connection"><span></span>Connecting</div>
+      </section>
+      <div class="grid">
+        <div class="left">
+          <section class="board" aria-label="Live scoreboard">
+            <div class="boardphoto"></div>
+            <div class="boardinner">
+              <div class="boardtop">
+                <div class="boardlabels">
+                  <span class="livechip"><b></b> LIVE</span
+                  ><span id="inning">Opening feed</span>
+                </div>
+                <span class="boardround" id="round">MATCH —</span>
+              </div>
+              <div class="teams" id="teams"><p>Loading live score…</p></div>
+              <div class="boardbottom">
+                <span><i data-i="map-pin"></i>Harbour Oval, Mumbai</span
+                ><span id="rr">CRR <strong>—</strong></span>
+              </div>
+            </div>
+          </section>
+          <div class="overstrip">
+            <span>THIS OVER</span>
+            <div
+              id="overballs"
+              class="overballs"
+              aria-label="Deliveries this over"
+            ></div>
+            <strong id="overruns"></strong>
+          </div>
+          <section class="panel timeline">
+            <div class="panelheading">
+              <div class="titlerow">
+                <span class="headicon"><i data-i="activity"></i></span>
+                <h2>Match timeline</h2>
+              </div>
+              <span class="submeta" id="ballcount"></span>
+            </div>
+            <div class="tabs" aria-label="Match timeline views">
+              <button class="sel" data-view="feed">Ball by ball</button
+              ><button data-view="score">Scorecard</button
+              ><button data-view="wrap">Innings wrap</button>
+            </div>
+            <div id="feed"></div>
+            <div id="score" hidden></div>
+            <div id="wrap" hidden></div>
+          </section>
+        </div>
+        <aside class="right">
+          <section class="panel prediction">
+            <div class="panelheading">
+              <div class="titlerow">
+                <span class="headicon orange"><i data-i="crosshair"></i></span>
+                <h2>Prediction desk</h2>
+              </div>
+              <span class="pts"><i data-i="zap"></i>10 pts</span>
+            </div>
+            <div class="predictionbody">
+              <div id="pickover" class="eyebrow">NEXT OVER</div>
+              <h3>How many runs?</h3>
+              <div class="buckets" aria-label="Predicted runs">
+                <button data-bucket="0-5">0–5</button
+                ><button data-bucket="6-10">6–10</button
+                ><button data-bucket="11+">11+</button>
+              </div>
+              <button class="primary" id="predict">
+                <i data-i="target"></i>Lock prediction
+              </button>
+              <p class="hint" id="pickhint">
+                Picks close at the first delivery.
+              </p>
+            </div>
+          </section>
+          <section class="panel pulse">
+            <div class="panelheading">
+              <div class="titlerow">
+                <span class="headicon"
+                  ><i data-i="chart-no-axes-column"></i
+                ></span>
+                <h2>Over pulse</h2>
+              </div>
+              <span class="submeta">RUNS / OVER</span>
+            </div>
+            <div id="chart"></div>
+          </section>
+          <section class="panel fanzone">
+            <div class="panelheading">
+              <div class="titlerow">
+                <span class="headicon gold"
+                  ><i data-i="message-circle"></i
+                ></span>
+                <h2>Fan zone</h2>
+              </div>
+            </div>
+            <div class="tabs">
+              <button data-fan="chat" class="sel">Fan chat</button
+              ><button data-fan="ask">
+                <i data-i="sparkles"></i>Ask the match
+              </button>
+            </div>
+            <div id="chat">
+              <div id="messages" role="log" aria-label="Fan messages"></div>
+              <form id="chatForm" class="composer">
+                <input
+                  id="chatText"
+                  maxlength="320"
+                  required
+                  aria-label="Chat message"
+                  placeholder="Join the conversation…"
+                /><button aria-label="Send chat message">
+                  <i data-i="send"></i>
+                </button>
+              </form>
+            </div>
+            <div id="ask" hidden>
+              <p class="askhint">
+                Ask a question about the recorded deliveries.
+              </p>
+              <div class="suggestions">
+                <button>Who is the top scorer?</button
+                ><button>What is the run rate?</button>
+              </div>
+              <p id="answer" aria-live="polite"></p>
+              <form id="askForm" class="composer">
+                <input
+                  id="question"
+                  maxlength="240"
+                  required
+                  aria-label="Match question"
+                  placeholder="Ask the match…"
+                /><button
+                  id="voice"
+                  type="button"
+                  aria-label="Dictate a question"
+                >
+                  <i data-i="mic"></i></button
+                ><button aria-label="Ask question">
+                  <i data-i="send"></i>
+                </button>
+              </form>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <span class="mini"><span class="brandball"></span>KRIKBUZZ LIVE</span
+      ><span>Harbour Series <b>·</b> Simulated live cricket</span>
+    </footer>
+    <dialog id="dialog">
+      <button class="close" aria-label="Close dialog">
+        <i data-i="x"></i>
+      </button>
+      <div id="dialogbody"></div>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

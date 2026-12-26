@@ -1,1 +1,25 @@
-{"id":"/","name":"Krikbuzz Live Match Centre","short_name":"Krikbuzz","description":"Harbour Series live scorecard, fan chat and over predictions.","start_url":"/","scope":"/","display":"standalone","background_color":"#f4f5f0","theme_color":"#10282e","icons":[{"src":"/assets/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"/assets/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+{
+  "id": "/",
+  "name": "Krikbuzz Live Match Centre",
+  "short_name": "Krikbuzz",
+  "description": "Harbour Series live scorecard, fan chat and over predictions.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f5f0",
+  "theme_color": "#10282e",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

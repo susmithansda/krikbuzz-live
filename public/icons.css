@@ -1,33 +1,99 @@
-i[data-i="activity"]{mask-image:url("/icons/activity.svg")}
-i[data-i="arrow-up-right"]{mask-image:url("/icons/arrow-up-right.svg")}
-i[data-i="audio-lines"]{mask-image:url("/icons/audio-lines.svg")}
-i[data-i="bell"]{mask-image:url("/icons/bell.svg")}
-i[data-i="chart-no-axes-column"]{mask-image:url("/icons/chart-no-axes-column.svg")}
-i[data-i="check"]{mask-image:url("/icons/check.svg")}
-i[data-i="chevron-down"]{mask-image:url("/icons/chevron-down.svg")}
-i[data-i="chevron-right"]{mask-image:url("/icons/chevron-right.svg")}
-i[data-i="chevrons-right"]{mask-image:url("/icons/chevrons-right.svg")}
-i[data-i="circle-dot"]{mask-image:url("/icons/circle-dot.svg")}
-i[data-i="circle-help"]{mask-image:url("/icons/circle-help.svg")}
-i[data-i="clock-3"]{mask-image:url("/icons/clock-3.svg")}
-i[data-i="crosshair"]{mask-image:url("/icons/crosshair.svg")}
-i[data-i="crown"]{mask-image:url("/icons/crown.svg")}
-i[data-i="flag"]{mask-image:url("/icons/flag.svg")}
-i[data-i="flame"]{mask-image:url("/icons/flame.svg")}
-i[data-i="list"]{mask-image:url("/icons/list.svg")}
-i[data-i="log-in"]{mask-image:url("/icons/log-in.svg")}
-i[data-i="map-pin"]{mask-image:url("/icons/map-pin.svg")}
-i[data-i="menu"]{mask-image:url("/icons/menu.svg")}
-i[data-i="message-circle"]{mask-image:url("/icons/message-circle.svg")}
-i[data-i="mic"]{mask-image:url("/icons/mic.svg")}
-i[data-i="orbit"]{mask-image:url("/icons/orbit.svg")}
-i[data-i="radio"]{mask-image:url("/icons/radio.svg")}
-i[data-i="send"]{mask-image:url("/icons/send.svg")}
-i[data-i="sparkles"]{mask-image:url("/icons/sparkles.svg")}
-i[data-i="target"]{mask-image:url("/icons/target.svg")}
-i[data-i="trophy"]{mask-image:url("/icons/trophy.svg")}
-i[data-i="user-round"]{mask-image:url("/icons/user-round.svg")}
-i[data-i="waves"]{mask-image:url("/icons/waves.svg")}
-i[data-i="wind"]{mask-image:url("/icons/wind.svg")}
-i[data-i="x"]{mask-image:url("/icons/x.svg")}
-i[data-i="zap"]{mask-image:url("/icons/zap.svg")}
+i[data-i="activity"] {
+  mask-image: url("/icons/activity.svg");
+}
+i[data-i="arrow-up-right"] {
+  mask-image: url("/icons/arrow-up-right.svg");
+}
+i[data-i="audio-lines"] {
+  mask-image: url("/icons/audio-lines.svg");
+}
+i[data-i="bell"] {
+  mask-image: url("/icons/bell.svg");
+}
+i[data-i="chart-no-axes-column"] {
+  mask-image: url("/icons/chart-no-axes-column.svg");
+}
+i[data-i="check"] {
+  mask-image: url("/icons/check.svg");
+}
+i[data-i="chevron-down"] {
+  mask-image: url("/icons/chevron-down.svg");
+}
+i[data-i="chevron-right"] {
+  mask-image: url("/icons/chevron-right.svg");
+}
+i[data-i="chevrons-right"] {
+  mask-image: url("/icons/chevrons-right.svg");
+}
+i[data-i="circle-dot"] {
+  mask-image: url("/icons/circle-dot.svg");
+}
+i[data-i="circle-help"] {
+  mask-image: url("/icons/circle-help.svg");
+}
+i[data-i="clock-3"] {
+  mask-image: url("/icons/clock-3.svg");
+}
+i[data-i="crosshair"] {
+  mask-image: url("/icons/crosshair.svg");
+}
+i[data-i="crown"] {
+  mask-image: url("/icons/crown.svg");
+}
+i[data-i="flag"] {
+  mask-image: url("/icons/flag.svg");
+}
+i[data-i="flame"] {
+  mask-image: url("/icons/flame.svg");
+}
+i[data-i="list"] {
+  mask-image: url("/icons/list.svg");
+}
+i[data-i="log-in"] {
+  mask-image: url("/icons/log-in.svg");
+}
+i[data-i="map-pin"] {
+  mask-image: url("/icons/map-pin.svg");
+}
+i[data-i="menu"] {
+  mask-image: url("/icons/menu.svg");
+}
+i[data-i="message-circle"] {
+  mask-image: url("/icons/message-circle.svg");
+}
+i[data-i="mic"] {
+  mask-image: url("/icons/mic.svg");
+}
+i[data-i="orbit"] {
+  mask-image: url("/icons/orbit.svg");
+}
+i[data-i="radio"] {
+  mask-image: url("/icons/radio.svg");
+}
+i[data-i="send"] {
+  mask-image: url("/icons/send.svg");
+}
+i[data-i="sparkles"] {
+  mask-image: url("/icons/sparkles.svg");
+}
+i[data-i="target"] {
+  mask-image: url("/icons/target.svg");
+}
+i[data-i="trophy"] {
+  mask-image: url("/icons/trophy.svg");
+}
+i[data-i="user-round"] {
+  mask-image: url("/icons/user-round.svg");
+}
+i[data-i="waves"] {
+  mask-image: url("/icons/waves.svg");
+}
+i[data-i="wind"] {
+  mask-image: url("/icons/wind.svg");
+}
+i[data-i="x"] {
+  mask-image: url("/icons/x.svg");
+}
+i[data-i="zap"] {
+  mask-image: url("/icons/zap.svg");
+}
