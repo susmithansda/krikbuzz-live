@@ -92,6 +92,8 @@ On this Windows PC, the browser check also runs with `$env:BROWSER_CHANNEL='msed
 
 ## Project map
 
+The [architecture document](ARCHITECTURE.md) covers the deployment, delivery flow, data model and trade-offs. To deploy the frontend on Vercel, import this repository at its root using the settings in `vercel.json`. Its API rewrite and the frontend build share the same backend hostname. Keep the backend running throughout judging.
+
 | File | Responsibility |
 | --- | --- |
 | `src/cricket.js` | Pure delivery transition, strike rotation, legal balls, chase, innings changes and prediction buckets |

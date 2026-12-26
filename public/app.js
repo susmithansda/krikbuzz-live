@@ -432,7 +432,7 @@ function connect() {
   const socket = new WebSocket(
     (location.protocol === "https:" ? "wss:" : "ws:") +
       "//" +
-      location.host +
+      (document.querySelector('meta[name="match-socket-host"]')?.content || location.host) +
       "/ws?matchId=demo&since=" +
       match.score.seq,
   );
