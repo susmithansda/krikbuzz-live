@@ -2,7 +2,7 @@
 
 A mobile-first cricket match centre for the fictional Harbour Series. Mumbai Comets and Chennai Tide play continuous five-over matches. Follow a chase, call the next over, inspect the scorecard, or ask who leads the match.
 
-**[Open the live match centre](https://governmental-proceeds-jungle-instant.trycloudflare.com)** · [Health check](https://governmental-proceeds-jungle-instant.trycloudflare.com/api/health) · [Walkthrough](WALKTHROUGH.md)
+**[Open the live match centre](https://krikbuzz-live-amber-omega.vercel.app)** · [Health check](https://krikbuzz-live-amber-omega.vercel.app/api/health) · [Walkthrough](WALKTHROUGH.md)
 
 ![Desktop match centre showing a live score, prediction desk and over-by-over chart](docs/match-centre.webp)
 
@@ -45,7 +45,7 @@ The Windows launcher supplies this topology on x64 Windows with PowerShell, Node
 .\scripts\host-demo.ps1 -Watch
 ```
 
-On the submission PC the supervisor is already running in the background. It checks the services every 15 seconds and requests that Windows stay awake while it runs. Keep the computer powered, connected and signed in during judging. A shutdown, forced sleep or network outage can interrupt access. The active URL is saved in `.runtime/public-url.txt`. Starting a new Quick Tunnel assigns a new URL, so update the submission link if the tunnel restarts. The hostname and connection limit are documented in [Cloudflare Quick Tunnels](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/).
+On the submission PC the supervisor is already running in the background. It checks the services every 15 seconds and requests that Windows stay awake while it runs. Keep the computer powered, connected and signed in during judging. A shutdown, forced sleep or network outage can interrupt access. The active URL is saved in `.runtime/public-url.txt`. Starting a new Quick Tunnel assigns a new URL, so update the backend hostname in vercel.json and redeploy the frontend if the tunnel restarts. The Vercel submission link stays the same. The hostname and connection limit are documented in [Cloudflare Quick Tunnels](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/).
 
 To end hosting, stop the project supervisor first, then its background services. Runtime logs are in `.runtime/`. Match records and VAPID keys live in `data/match.sqlite`. Both directories, the environment file and dependencies are excluded from the source submission.
 
